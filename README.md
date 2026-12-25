@@ -4,6 +4,8 @@ Classifying sentences from financial news as **positive**, **neutral** or **nega
 
 **Demo:** [huggingface.co/spaces/Anis30/financial-news-sentiment](https://huggingface.co/spaces/Anis30/financial-news-sentiment) (both models run in your browser)
 
+![Demo](figures/demo.png)
+
 ## Results
 
 Same 484 test sentences for every model:
