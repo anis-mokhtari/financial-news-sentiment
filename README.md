@@ -71,7 +71,7 @@ curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" \
 
 An interactive test page is available at `http://localhost:8000/docs`.
 
-Reproduce everything (about 80 minutes on 2 CPU cores, much less on a GPU; Macs with Apple Silicon are supported):
+Reproduce everything (about 80 minutes on 2 CPU cores, measured; the script also uses an NVIDIA GPU or an Apple Silicon Mac if it finds one, not tested):
 
 ```bash
 pip install -r requirements.txt
@@ -98,7 +98,7 @@ The trained model is stored on the `model-weights` branch.
 ## Limits
 
 - Small test set: only 60 negative sentences, hence the confidence interval.
-- One source of data, mostly about Nordic companies, in the 2000s style of press releases. Performance on tweets or other markets is unknown.
+- One source of data, with many sentences about Finnish companies, mostly from 2005 to 2010. Performance on tweets or other markets is unknown.
 - Sentiment of a sentence is not a trading signal. No link with stock prices was tested.
 
 ## License
