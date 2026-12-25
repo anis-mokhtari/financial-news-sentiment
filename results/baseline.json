@@ -1,0 +1,66 @@
+{
+  "best_params": {
+    "clf__C": "10",
+    "clf__class_weight": "balanced",
+    "tfidf__min_df": "2",
+    "tfidf__ngram_range": "(1, 2)"
+  },
+  "cv_macro_f1": 0.73,
+  "val": {
+    "macro_f1": 0.7313,
+    "accuracy": 0.7686
+  },
+  "test": {
+    "macro_f1": 0.717,
+    "accuracy": 0.7727
+  },
+  "majority_test": {
+    "macro_f1": 0.2482,
+    "accuracy": 0.593
+  },
+  "vocabulary_size": 12552,
+  "top_words": {
+    "negative": [
+      "down",
+      "decreased",
+      "fell",
+      "result",
+      "off",
+      "lower",
+      "staff",
+      "decreased to",
+      "down from",
+      "to eur",
+      "lay",
+      "cut"
+    ],
+    "neutral": [
+      "is",
+      "business",
+      "approximately",
+      "includes",
+      "no",
+      "stake",
+      "development",
+      "range",
+      "mn and",
+      "six",
+      "include",
+      "covers"
+    ],
+    "positive": [
+      "rose",
+      "increase",
+      "increased",
+      "up from",
+      "grew",
+      "signed",
+      "up",
+      "leading",
+      "rose to",
+      "positive",
+      "strong",
+      "growth"
+    ]
+  }
+}
