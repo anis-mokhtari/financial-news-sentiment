@@ -1,0 +1,46 @@
+{
+  "checkpoint": "yiyanghkust/finbert-pretrain",
+  "lr": 2e-05,
+  "seed": 44,
+  "epochs": 4,
+  "batch_size": 16,
+  "device": "cpu",
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6429,
+      "macro_f1": 0.8371,
+      "accuracy": 0.8533
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2942,
+      "macro_f1": 0.8375,
+      "accuracy": 0.8471
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1446,
+      "macro_f1": 0.8407,
+      "accuracy": 0.8492
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0685,
+      "macro_f1": 0.8364,
+      "accuracy": 0.8471
+    }
+  ],
+  "val": {
+    "epoch": 3,
+    "train_loss": 0.1446,
+    "macro_f1": 0.8407,
+    "accuracy": 0.8492
+  },
+  "test": {
+    "macro_f1": 0.8338,
+    "accuracy": 0.8533
+  },
+  "minutes": 18.3
+}
