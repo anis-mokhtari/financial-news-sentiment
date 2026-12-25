@@ -1,0 +1,13 @@
+{
+  "onnx_32_bits": {
+    "size_mb": 439.2,
+    "macro_f1": 0.8248,
+    "median_ms_per_sentence": 56.9
+  },
+  "onnx_quantized": {
+    "size_mb": 80.3,
+    "macro_f1": 0.8172,
+    "median_ms_per_sentence": 45.7
+  },
+  "same_prediction": 0.9876
+}

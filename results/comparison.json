@@ -1,0 +1,86 @@
+{
+  "test_sentences": 484,
+  "majority": {
+    "macro_f1": 0.2482,
+    "accuracy": 0.593,
+    "f1_per_class": {
+      "negative": 0.0,
+      "neutral": 0.7445,
+      "positive": 0.0
+    },
+    "errors": 197
+  },
+  "baseline": {
+    "macro_f1": 0.717,
+    "accuracy": 0.7727,
+    "f1_per_class": {
+      "negative": 0.6207,
+      "neutral": 0.8443,
+      "positive": 0.6861
+    },
+    "errors": 110
+  },
+  "finbert_deployed": {
+    "seed": 43,
+    "lr": 2e-05,
+    "macro_f1": 0.8248,
+    "accuracy": 0.8492,
+    "f1_per_class": {
+      "negative": 0.8067,
+      "neutral": 0.8916,
+      "positive": 0.7761
+    },
+    "errors": 73
+  },
+  "finbert_3_seeds": {
+    "macro_f1_mean": 0.8357,
+    "macro_f1_std": 0.012,
+    "accuracy_mean": 0.8554,
+    "each_seed": {
+      "42": 0.8485,
+      "43": 0.8248,
+      "44": 0.8338
+    }
+  },
+  "gap_95_interval": [
+    0.0598,
+    0.1573
+  ],
+  "overlap": {
+    "both_right": 347,
+    "only_finbert_right": 64,
+    "only_baseline_right": 27,
+    "both_wrong": 46
+  },
+  "accuracy_by_agreement": {
+    "50-66%": {
+      "n": 57,
+      "baseline": 0.5965,
+      "finbert": 0.5789
+    },
+    "66-75%": {
+      "n": 74,
+      "baseline": 0.6622,
+      "finbert": 0.6892
+    },
+    "75-99%": {
+      "n": 124,
+      "baseline": 0.7661,
+      "finbert": 0.8468
+    },
+    "100%": {
+      "n": 229,
+      "baseline": 0.8559,
+      "finbert": 0.9694
+    }
+  },
+  "positive_negative_flips": {
+    "baseline": 20,
+    "finbert": 10
+  },
+  "sentences_about_losses_costs_debt": {
+    "n": 24,
+    "baseline_accuracy": 0.5,
+    "finbert_accuracy": 0.625
+  }
+}

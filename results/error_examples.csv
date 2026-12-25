@@ -1,0 +1,138 @@
+row,sentence,label,baseline,finbert,finbert_confidence,agreement
+51,"The world 's second largest stainless steel maker said net profit in the three-month period until Dec. 31 surged to euro603 million US$ 781 million , or euro3 .33 US$ 4.31 per share , from euro172 million , or euro0 .94 per share , the previous year .",positive,negative,positive,0.9978,100%
+60,The company supports its global customers in developing new technologies and offers a fast route from product development to applications and volume production .,neutral,neutral,positive,0.794,66-75%
+71,"- So , the sales growth of cars considerably influence on the tires market '' .",neutral,positive,neutral,0.9878,50-66%
+101,Construction volumes meanwhile grow at a rate of 10-15 percent annually .,positive,neutral,positive,0.9981,100%
+148,According to Deputy MD Pekka Silvennoinen the aim is double turnover over the next three years .,positive,neutral,positive,0.5068,75-99%
+220,Its market share widened to 48.51 percent from 48.31 percent a year earlier .,positive,negative,negative,0.6242,100%
+304,"TietoEnator itself uses Nokia 's Intellisync Mobile Suite 's wireless email , calendar , and device management capabilities , and the company will now extend these services to its customers .",positive,neutral,positive,0.8209,66-75%
+392,"As previously announced , GeoSentric Oyj entered into financing agreements with its lead investor on June 30 , 2010 enabling the Company to receive financing up to the aggregate amount of 6M .",neutral,positive,positive,0.9957,50-66%
+468,"A corresponding increase of 85,432.50 euros in Ahlstrom 's share capital has been entered in the Trade Register today .",neutral,positive,positive,0.9245,75-99%
+515,"The decision to sell a share in Lenenergo was reached in line with Fortum 's strategic plans to invest mainly in generating assets in Russia , while Lenenergo is a grid company , the press release said .",positive,neutral,neutral,0.6838,50-66%
+540,Peer Peugeot fell 0.81 pct as its sales rose only 6.3 pct from the same period last year .,negative,positive,positive,0.8341,66-75%
+551,Nokian Capacitors ' equipment will be used to raise the capacity and reliability of the Indian grid .,positive,neutral,positive,0.9894,50-66%
+613,"On January 29 , 2009 The largest Nordic bank Nordea and Finnish retail chain Stockmann launched a regionally unique cooperation project : they are the first to introduce a common MasterCard credit card enabling payments in different states and stores .",neutral,neutral,positive,0.6592,50-66%
+660,Airvana 's UMTS Home Base Station femto cell uses software-based functionality and off-the-shelf silicon to accelerate feature development and reduce product cost .,positive,neutral,neutral,0.9955,66-75%
+662,The costs of the new ropax vessels are 30 % lower than those of the present ones .,positive,negative,neutral,0.5414,75-99%
+723,"Okmetic 's products are based on high-tech expertise that generates added value for customers , innovative product development and an extremely efficient production process .",positive,neutral,neutral,0.9585,66-75%
+796,16 February 2011 - Finnish industrial machinery company Metso Oyj ( HEL : MEO1V ) said today it will deliver minerals processing equipment and basic engineering to Canadian miner Northland Resources ( OSL : NAUR ) ( TSE : NAU ) .,positive,neutral,positive,0.9837,50-66%
+817,All of Raisio 's divisions recorded an operating profit .,positive,neutral,neutral,0.9986,75-99%
+821,"As a domestic business , Best-In is already close to Finnish dog owners .",positive,neutral,positive,0.9955,66-75%
+826,"Comptel , a vendor of dynamic Operations Support System ( OSS ) software , has been selected by Orascom Telecom ( OTH ) as partner for provisioning and activation solutions for mobile services .",positive,neutral,neutral,0.9982,66-75%
+843,"HELSINKI ( AFX ) - Metso said it will upgrade one of UPM-Kymmene 's four paper machines at the latter 's mill in Jaemsaenkoski with a new coating color supply system , machine and process controls and quality measurements .",positive,neutral,positive,0.9961,66-75%
+844,"However , Simdax will remain available in the markets where it already has been approved as it has marketing authorisations or submitted applications in more than 40 countries , Orion added .",positive,neutral,neutral,0.9949,66-75%
+854,"Kone 's factory located at Ayanambakkam , a suburb to the west of Chennai , is a fully integrated facility which gives it the capability to address costs .",positive,positive,neutral,0.6029,50-66%
+863,"Nevertheless , Fitch notes that the business fundamentals of the three banks currently remain sound .",positive,neutral,positive,0.984,66-75%
+866,NORDIC BUSINESS REPORT-26 June 2006-Metso Corporation wins EUR50m equipment order in Australia -® 1998-2006 M2 COMMUNICATIONS LTD The Finnish engineering and technology group Metso Corporation said on Monday ( 26 June ) that it has received a EUR50m equipment order in Australia .,positive,neutral,positive,0.9981,75-99%
+882,Stora Enso will record a capital gain of EUR 33 million as a non-recurring financial item in its fourth quarter 2006 results .,neutral,neutral,positive,0.8632,50-66%
+895,The company is also featured in the Ethibel Pioneer Investment Register and included in Innovest 's Global 100 list of the world 's most sustainable corporations .,positive,neutral,neutral,0.9984,75-99%
+901,The mill has long traditions and holds an established position in the markets .,positive,neutral,neutral,0.9726,75-99%
+905,The parties have also agreed on options that allow UH to extensively implement later on also functionalities of human resources management .,positive,neutral,neutral,0.9783,66-75%
+911,"To choose BasWare as the tools for our Financial Service seemed like a natural continuation of our cooperation '' , says Tommi Leskinen , Financial Applications Manager , Neste Oil Corporation .",neutral,positive,neutral,0.9929,50-66%
+936,"According to a report by Neomarkka , Kuitu Finland 's customers are interested in buying the company 's products when it restarts production .",positive,neutral,neutral,0.9953,75-99%
+982,The parties have agreed to negotiate definitive distribution and license agreements by the end of June 2010 .,positive,neutral,positive,0.6415,66-75%
+995,"Israeli cable network operator HOT Telecom has chosen Teleste , an international technology group , as its exclusive provider of FTTx equipment in Israel , according to Teleste today .",positive,positive,neutral,0.9916,50-66%
+1000,`` BG Crane has been a strong partner for Hiab in Australia for many years .,neutral,positive,positive,0.9783,66-75%
+1032,Finnish Civil Aviation Administration decided to temporarily reopen Finnish capital 's Helsinki airport since 3 p.m. to 11 p.m. Monday local time .,neutral,neutral,negative,0.9182,66-75%
+1045,It will use the proceeds from the transaction to achieve its target .,neutral,positive,positive,0.7032,66-75%
+1047,"Last year , Lemminkainen completed the Kouvola K-supermarket contract .",positive,positive,neutral,0.8819,50-66%
+1065,"Our solutions are fully Arabized , and our message is that we want to become the IT partner of choice for businesses in the Near-East region .",neutral,positive,neutral,0.515,75-99%
+1087,"The Estonian beverages maker A. Le Coq today brought to the market a new premium class beer , A. Le Coq Special , investing 6 million kroons EUR 383,000 into its development and planning to sell three million liters of the beer during the next year .",neutral,neutral,positive,0.9832,66-75%
+1100,"The report provides a comprehensive insight into the company , including business structure and operations , executive biographies and key competitors .",positive,neutral,neutral,0.9975,50-66%
+1154,"According to Vauramo , the plant 's lifting equipment is suitable for Asian and for some Chinese trucks .",neutral,neutral,positive,0.9083,66-75%
+1218,"Finnish holding company Panostaja Oyj said on June 12 , 2007 it has signed a letter of intent to acquire local Lahden Lampokasittely Oy and Heatmasters Oy , active in the heat treatment of metals , for a total 3.1 mln euro ( $ 4.1 mln ) .",neutral,positive,positive,0.9974,66-75%
+1240,"Iggesunds Bruk in Sweden is one of the most advanced , fully integrated pulp and paperboard mills in the world .",positive,neutral,neutral,0.9831,50-66%
+1362,The company said shareholders will be able to vote on the agreement at an EGM scheduled for later this month .,neutral,positive,neutral,0.8948,75-99%
+1373,The EUR 0.7 million non-recurring expenses have been recorded for the third quarter .,neutral,negative,neutral,0.9986,100%
+1696,Finnish plumbing and heating systems supplier Uponor announced a company-wide cost reduction program in August 2008 .,neutral,negative,positive,0.9958,50-66%
+1697,Finnish plumbing and heating systems supplier Uponor Corporation ( OMX Helsinki : UNR1V ) said on Tuesday ( 12 August ) that its board of directors has authorised the management to proceed with a company-wide cost reduction program .,positive,negative,positive,0.8166,50-66%
+1698,"A Flurry Analytics spokesperson said that , as it was only measuring Windows Phone 7 data for some weeks , the firm double-checked the data to make sure the 66 per cent rise was not an aberration .",neutral,neutral,positive,0.9907,75-99%
+1741,"Also , it is bringing in `` the right kind of people '' to upgrade its human resources .",positive,neutral,positive,0.9741,66-75%
+1816,"With Aldata , we can help retailers ensure that their merchandising and selections reflect customer demand and their evolving shopping behavior . ''",neutral,positive,neutral,0.9558,50-66%
+1847,It said Comptel delivers reliable provisioning and activation solutions which improve fulfilment processes for operators .,neutral,positive,positive,0.9772,66-75%
+1856,"So far the company has awarded more than $ 350,000 worth of tools and materials .",neutral,neutral,positive,0.9984,75-99%
+1888,CDLI highlights the companies that provided the most comprehensive response to the Carbon Disclosure Project CDP information request .,positive,neutral,neutral,0.9979,50-66%
+1914,"The familiar blue , white , and red HK seal has received a more authentic look .",neutral,positive,positive,0.869,50-66%
+1931,"Shares in Royal and Sun Alliance continued to slide back from a 12-month high of 172p last month , after a potential suitor ruled itself out of a takeover bid .",negative,neutral,negative,0.8205,100%
+1942,"The negotiations were carried out in a constructive manner , and all parties tried to find a solution to the situation .",positive,neutral,neutral,0.9971,66-75%
+1944,"After the reporting period , BioTie North American licensing partner Somaxon Pharmaceuticals announced positive results with nalmefene in a pilot Phase 2 clinical trial for smoking cessation .",positive,neutral,positive,0.9984,100%
+1945,"`` Indo-Russia trade can cross the targeted 10 billion dollars by 2010 and double to 20 billion dollars by 2015 , if trade irritants and procedural hassles are resolved , '' the chamber said in its survey on obstacles to trade with Russia .",positive,positive,neutral,0.7035,50-66%
+1954,"In complying with the European Water Framework Directive requirements , the pre-treatment unit will be fully renovated , including hydraulics of waste water inception , degridding , sand and grease removal and treatment and deodorization of the unit .",positive,neutral,neutral,0.9679,50-66%
+2021,Loss after taxes amounted to EUR 1.2 mn compared to a loss of 2.6 mn .,positive,negative,negative,0.8487,75-99%
+2085,Diluted loss per share stood at EUR 0.15 versus EUR 0.26 .,positive,negative,negative,0.9931,75-99%
+2123,"In the first quarter of 2010 , the mark-to-market result was a pretax profit of EUR 133 million versus a loss of EUR 32 million in the same period last year .",positive,negative,positive,0.9942,100%
+2140,"MADISON , Wis. , Feb. 6 - PRNewswire - -- Fiskars announces that the United States Patent and Trademark Office has granted a trademark registration for the color orange on its iconic scissor handles .",positive,neutral,neutral,0.6085,66-75%
+2171,"Previously , EB delivered a custom solution for LG Electronics and now is making it commercially available for other mobile terminal vendors as well as to wireless operators .",positive,neutral,neutral,0.9899,100%
+2172,"Previously , Vaahto Pulp has supplied headboxes with rectifier roll and dilution control technology for Stora Enso 's mill in Imatra , eastern Finland .",neutral,positive,neutral,0.9985,50-66%
+2174,Profit of the accounting period was EUR 0.3 mn .,neutral,negative,neutral,0.9989,75-99%
+2176,"Re-use back into PET bottles has also steadily increased and the rate of use in strapping tape has picked up again after a dip in 2005 , Petcore said previously .",positive,positive,neutral,0.8795,100%
+2205,The company is well positioned in Brazil and Uruguay .,positive,neutral,positive,0.9981,100%
+2229,The long-term contract is global .,positive,neutral,neutral,0.9987,50-66%
+2239,"Then , it said the contract was estimated to contribute more than EUR150m to its net sales in 2010 .",positive,positive,neutral,0.9609,75-99%
+2290,Profit for the period was EUR 15.6 mn compared to EUR 14.1 mn in 2007 .,positive,negative,negative,0.9091,100%
+2302,"The EBITDA was EUR116m compared to EUR115m , corresponding to an EBITDA margin of 33 % .",positive,positive,negative,0.8002,50-66%
+2326,The carrier said its Area travel agency is to sell most of its outlets to sister chain Suomen Matkatoimisto (SMT)and use its remaining bricks-and-mortar presence to primarily target business customers going forward .,neutral,positive,neutral,0.9982,66-75%
+2347,"` Nordea 's definitely too big for Sampo to acquire , ' said an analyst ` But Sampo would appear to have an agenda for Nordea ahead of the privatisation .",neutral,positive,neutral,0.9162,100%
+2348,`` Fixed Mobile Convergence solutions represent a key value proposition in today 's communication market .,neutral,neutral,positive,0.9468,66-75%
+2362,"About 36 % of this came from Aspo Chemicals , 39 % from Aspo Shipping and 25 % from Aspo Systems .",neutral,positive,neutral,0.9987,100%
+2433,Earnings per share were EUR -0.04 -0.06 .,neutral,negative,neutral,0.8345,75-99%
+2548,Related links : Flexiblebaseloadoperation TheWartsila32generating set Gasconversions This is the shorter of two versions of this press release .,neutral,positive,neutral,0.9978,100%
+2658,The plans will result in the introduction of new and highly specialized manufacturing methods and also entail changes to personnel at the facility .,neutral,negative,neutral,0.9939,50-66%
+2723,55 workers in +àm+Ñl will be affected by the close-down .,negative,negative,neutral,0.9678,66-75%
+2923,"Headline of release dated March 26 , 2008 should read : Acacia Subsidiary Enters into Settlement Agreement for Rule Based Monitoring Technology with F-Secure ( sted Acacia Technologies Licenses Rule Based Monitoring Technology to F-Secure ) .",neutral,neutral,positive,0.9262,50-66%
+2927,Her last position in Nokia Siemens Networks was head of Business Human Resources NSN global IT .,neutral,positive,neutral,0.9971,100%
+2946,In addition the deal includes a call option which will enable Maritim Food AS to increase its holding in Sandanger AS to 51 % in the future .,positive,neutral,neutral,0.7333,50-66%
+3025,"Microsoft also churned up its courtship , agreeing to use the Navteq mapping service , which is offered by a company Nokia bought for $ 8.1 billion a few years ago .",positive,positive,neutral,0.9571,66-75%
+3029,"M-real Corporation Stock Exchange Release 27 August 2009 at 3.15 pm M-real has received the EUR 190 million cash payment from Sappi M-real Corporation , a part of Mets+ñliitto Group , divested its Graphic Papers business to Sappi Limited at the end of 2008 for EUR 750 million .",neutral,positive,neutral,0.9848,75-99%
+3198,"The company will also shut one paper machine in Finland and one in Austria , as well as two label paper machines in Finland for up to 10 months , Helsinki-based UPM said yesterday .",neutral,neutral,negative,0.9928,50-66%
+3230,"The engine has an electrical output of 18,321 kW , making it the largest gas powered generating set in the world .",neutral,positive,neutral,0.9751,66-75%
+3306,"The permanent magnet generators and power converters are today the preferred solution in new wind turbine designs , the company said .",neutral,neutral,positive,0.7394,66-75%
+3398,"The world of glass is coming to Egypt and we invite Visitors from all around the world to attend Glass World Exhibition 2009 , Register Now at www.glassworldex.com",neutral,positive,neutral,0.9935,75-99%
+3439,We are now taking Marimekko there on a distinctly more significant scale .,neutral,positive,neutral,0.9976,75-99%
+3455,"---------------------------------------------------------------------- -------------- Munich , 14 January 2008 : BAVARIA Industriekapital AG closed the acquisition of Elcoteq Communications Technology GmbH in Offenburg , Germany , with the approval of the",neutral,neutral,positive,0.7655,75-99%
+3497,"After non-recurring items of EUR 177mn , profit amounted to EUR 20mn .",neutral,negative,neutral,0.9987,100%
+3563,Earnings per share EPS in the first quarter amounted to a loss of EUR0 .20 .,neutral,negative,negative,0.989,66-75%
+3576,Finnish fibers and plastics producer Suominen Corporation OMX Helsinki : SUY1V reported on Wednesday 22 October an operating loss of EUR0 .8 m on net sales of EUR55 .2 m for the third quarter of 2008 .,neutral,negative,negative,0.5914,75-99%
+3577,"Finnish Neste Oil that was previously on the list , has fallen off the list completely .",neutral,negative,neutral,0.6248,75-99%
+3593,"Garmin fell 4.5 percent to $ 34.53 at 1:33 p.m. in New York , while Google slid 0.7 percent at $ 576.50 .",neutral,negative,negative,0.9954,50-66%
+3674,Mr K.R. Vasantha has been appointed Managing Director of Incap Contract Manufacturing Services Pvt. Ltd. .,neutral,positive,neutral,0.998,100%
+3700,"Our key geographical markets are Europe , Russian Federation , Middle-East , South-Africa and Japan .",neutral,positive,neutral,0.9984,100%
+3759,The bank 's leasing arm Nordea Liising ended the year with a profit of 4.4 million euros .,neutral,positive,neutral,0.6106,100%
+3782,The company expects its net sales for the whole 2009 to be at previous year levels .,neutral,positive,neutral,0.6562,75-99%
+3959,"UPM is the biggest producer of magazine paper in Europe , with a market share of over 30 pct , and it is likely to say that prices in the segment were at best flat during the quarter , analysts said .",neutral,positive,positive,0.6008,50-66%
+3967,"We look forward to take part in the future development of the company , '' says Tomas Billing , President of Nordstjernan .",neutral,positive,neutral,0.9792,75-99%
+3979,"In the third quarter of fiscal 2008 Efore swung to a net loss of EUR 400,000 versus a net profit of EUR 200,000 for the corresponding period of fiscal 2007 .",negative,positive,positive,0.9959,100%
+4006,Expense ratio was 102.6 % compared to 92.9 % in the corresponding period in 2005 .,negative,positive,positive,0.7256,75-99%
+4056,"Operating profit margin was 8.3 % , compared to 11.8 % a year earlier .",negative,positive,positive,0.8909,100%
+4082,Cash flow from business operations totalled EUR 0.4 mn compared to a negative EUR 15.5 mn in the first half of 2008 .,positive,negative,positive,0.8198,100%
+4121,The company initially estimated that it would cut up to 30 jobs .,negative,positive,negative,0.993,50-66%
+4150,Finnish Stockmann Group 's mail order unit Hobby Hall has launched a trial marketing campaign in Russia .,neutral,neutral,positive,0.7062,100%
+4181,"Finnish Suominen Flexible Packaging Ltd , owned by local textile company Suominen Corporation Group ( HEL : SUY1V ) , said today that it would start employee negotiations concerning its entire personnel in Finland .",negative,negative,neutral,0.8068,50-66%
+4197,It is a disappointment to see the plan folded .,negative,neutral,negative,0.7906,75-99%
+4249,"The interim report for the first quarter is published on May 8 , 2009 .",neutral,negative,neutral,0.9982,100%
+4291,A 2001 agreement expired earlier this month .,neutral,positive,neutral,0.9963,100%
+4308,"However , the brokers ' ratings on the stock differ .",neutral,positive,neutral,0.9964,100%
+4332,The difference can be explained by the fact that two shipping companies have stopped operating in the Gulf of Finland .,neutral,positive,negative,0.9962,75-99%
+4354,"We have also cut our price projections for paper and packaging , '' an analyst with Goldman Sachs said on a note on Monday .",negative,positive,negative,0.9703,66-75%
+4377,"The Estonian electronic components factory , Elcoteq , is running out of material because of the closure of air traffic .",negative,negative,neutral,0.9246,75-99%
+4382,"Copper , lead and nickel also dropped ... HBOS ( HBOS ) plummeted 20 % to 70.3 pence after saying this year+ó ??",negative,neutral,negative,0.9958,100%
+4421,The recent troubles simply make NETeller cheaper .,negative,neutral,neutral,0.4997,75-99%
+4422,The union filed a grievance over the company 's overtime assignment policies .,negative,neutral,neutral,0.9188,50-66%
+4426,"`` The implementation of these programs has had , and will have , negative impacts on 2006 and 2007 earnings , '' Mr Meiklejohn said .",negative,neutral,negative,0.9932,100%
+4440,The dismissed staff members will now take the matter to court unless it can be settled outside .,negative,positive,neutral,0.9972,75-99%
+4468,"Tieto was looking for an energy solution which would best support the idea of sustainable development , and we were happy to be able to provide such a solution , saysJouni Haikarainen , Vice President , Fortum .",positive,neutral,positive,0.9978,66-75%
+4489,"W+ñrtsil+ñ 's solution has been selected for its low fuel consumption , environmentally sound technology , and global service support .",positive,positive,neutral,0.9899,66-75%
+4492,"The previously concluded adaptation measures , concerning other staff , were adequate for the time being , and the planning operations continue as before at the plant , the company said .",positive,neutral,positive,0.9971,50-66%
+4510,"We offer our clients integrated management consulting , total solutions for complex projects and efficient , best-in-class design and supervision .",neutral,positive,positive,0.9265,75-99%
+4520,"Tallink Silja attributes the significant drop to problems with the booking system that was taken into operation in October , the sale of trailer ferry ` Sky Wind ' and the route between Stockholm and Riga , which has won passengers from the Helsinki-Stockholm route .",negative,neutral,negative,0.9944,100%
+4543,"According to Scanfil , demand for telecommunications network products has fluctuated significantly in the third quarter of 2006 , and the situation is expected to remain unstable for the rest of the year .",negative,positive,negative,0.9951,75-99%
+4547,The announcement comes two weeks before a key licensing agreement expires between between the two companies which are embroiled in a disagreement over royalty payments for Texas Instrument chips which use Qualcomm-patented technology .,negative,positive,negative,0.9569,66-75%
+4550,"Samsung currently occupies third place and lost ground during the quarter , dropping by 1.8 % to an 11.1 % share overall .",negative,neutral,negative,0.9963,100%
+4563,Small investors have voiced fears that the shares will end up with risk investors .,negative,neutral,negative,0.8428,75-99%
+4564,"The result will also be burdened by increased fixed costs associated with operations in China , and restructuring costs in Japan .",negative,positive,negative,0.969,100%
+4623,The repurchases shall decrease the distributable capital and reserves .,negative,neutral,neutral,0.9788,66-75%
+4698,Prices and delivery volumes of broadband products decreased significantly in 2005 .,negative,neutral,negative,0.9946,100%
+4756,The company said that sales in the three months to the end of March slid to EUR86 .4 m US$ 113.4 m from EUR91 .2 m last year .,negative,positive,negative,0.9973,100%
+4775,"The announcement pushed Freenet shares down 6.3 % , or EUR0 .71 , in Frankfurt trade to EUR10 .65 as investors gave up hope United Internet AG and Drillisch would pursue their own takeover and breakup of Freenet .",negative,neutral,negative,0.9924,100%
+4778,"According to the company , in addition to normal seasonal fluctuation the market situation has weakened during autumn 2008 .",negative,neutral,negative,0.9949,100%
+4834,"Net sales of the Paper segment decreased to EUR 221.6 mn in the second quarter of 2009 from EUR 241.1 mn in the second quarter of 2008 , while operating profit excluding non-recurring items rose to EUR 8.0 mn from EUR 7.6 mn .",negative,negative,positive,0.8901,50-66%
