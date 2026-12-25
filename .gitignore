@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project: downloaded data and trained weights are rebuilt by the scripts
+data/
+models/
+.DS_Store
